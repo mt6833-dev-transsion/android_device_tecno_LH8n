@@ -76,3 +76,4 @@
 
 # Tkv block device
 /dev/block/by-name/tkv(_[ab])?                                                      u:object_r:tkv_block_device:s0
+/dev/block/by-name/tranfs                                                           u:object_r:tranfs_block_device:s0
