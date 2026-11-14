@@ -30,5 +30,6 @@ allow mtk_hal_camera property_socket:sock_file write;
 allow mtk_hal_camera hal_trancamserver_hwservice:hwservice_manager find;
 
 set_prop(mtk_hal_camera, vendor_mtk_camera_prop)
+get_prop(mtk_hal_camera, vendor_mtk_graphics_hwc_hdr_prop)
 
 allow mtk_hal_camera system_data_file:dir { search };

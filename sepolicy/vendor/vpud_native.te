@@ -1,1 +1,2 @@
 allow vpud_native vendor_camera_prop:file { read open getattr };
+dontaudit vpud_native default_prop:file r_file_perms;
