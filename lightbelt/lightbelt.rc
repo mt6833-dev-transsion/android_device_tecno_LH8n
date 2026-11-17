@@ -1,0 +1,14 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# init.mt6833.rc already creates these nodes; repeat defensively so the
+# privileged app can open the command node even if a vendor change drops it.
+on boot
+    chown system system /sys/led/led/tran_led_cmd
+    chmod 0660 /sys/led/led/tran_led_cmd
+
+# Belt-and-suspenders start; BootReceiver also starts the service.
+on property:sys.boot_completed=1
+    exec -u system -- /system/bin/am startservice --user 0 -n org.lineageos.lh8n.glyph/.GlyphService

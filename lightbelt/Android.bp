@@ -1,0 +1,45 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_app {
+    name: "Lightbelt",
+    owner: "tecno",
+    vendor: false,
+    system_ext_specific: true,
+    privileged: true,
+    platform_apis: true,
+    certificate: "platform",
+
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+
+    required: [
+        "Lightbelt_default_permissions",
+        "Lightbelt_privapp_permissions",
+    ],
+
+    optimize: {
+        enabled: false,
+    },
+}
+
+prebuilt_etc {
+    name: "Lightbelt_privapp_permissions",
+    owner: "tecno",
+    system_ext_specific: true,
+    sub_dir: "permissions",
+    src: "privapp-permissions-org.lineageos.lh8n.glyph.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "Lightbelt_default_permissions",
+    owner: "tecno",
+    system_ext_specific: true,
+    sub_dir: "default-permissions",
+    src: "default-permissions-org.lineageos.lh8n.glyph.xml",
+    filename_from_src: true,
+}

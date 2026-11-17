@@ -420,5 +420,12 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/wifi/,$(TARGET_COPY_OUT_VENDOR)/etc/wifi)
 
+# LightBelt (stock backlight effects / glyph lights)
+PRODUCT_PACKAGES += \
+    Lightbelt
+
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/lightbelt/lightbelt.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/lightbelt.rc
+
 # Inherit the sign keys
 $(call inherit-product, vendor/lineage-priv/keys/keys.mk)

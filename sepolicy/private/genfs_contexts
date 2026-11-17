@@ -53,6 +53,13 @@ genfscon sysfs /devices/platform/.*/mt6359p-gauge/disable_nafg u:object_r:sysfs_
 genfscon sysfs /devices/platform/soc/.*/mt6377-gauge/disable_nafg u:object_r:sysfs_dis_nafg:s0
 genfscon sysfs /devices/platform/.*/mt6363-gauge/disable_nafg u:object_r:sysfs_dis_nafg:s0
 
+# LightBelt (AW22xxx backlight effect) command node.
+# The vendor driver exposes /sys/led/led/tran_led_cmd; keep a few candidate
+# paths so the label survives sysfs layout differences across kernels.
+genfscon sysfs /led/led/tran_led_cmd u:object_r:sysfs_lightbelt:s0
+genfscon sysfs /class/leds/aw22xxx_led/tran_led_cmd u:object_r:sysfs_lightbelt:s0
+genfscon sysfs /devices/virtual/led/led/tran_led_cmd u:object_r:sysfs_lightbelt:s0
+
 # PMIC / Extdev IO
 genfscon sysfs /devices/platform/10027000.spmi/spmi-0/.*/mt6315.*regulator/extbuck_access u:object_r:sysfs_pmu:s0
 genfscon sysfs /devices/platform/10027000.spmi/spmi-0/.*/extbuck_debug/extbuck_access u:object_r:sysfs_pmu:s0

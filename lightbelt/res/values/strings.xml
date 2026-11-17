@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">LightBelt</string>
+    <string name="service_notification_title">LightBelt</string>
+    <string name="service_notification_text">Backlight effects are active</string>
+    <string name="tile_label">LightBelt</string>
+    <string name="tile_on">On</string>
+    <string name="tile_off">Off</string>
+
+    <string name="master_title">Backlight effects</string>
+    <string name="listener_title">Notification access</string>
+    <string name="listener_summary_on">Enabled for LightBelt</string>
+    <string name="listener_summary_off">Tap to enable notification effects</string>
+    <string name="listener_button">Open notification access</string>
+
+    <string name="call_effect">Incoming call effect</string>
+    <string name="notification_effect">Notification effect</string>
+    <string name="music_effect">Music effect</string>
+    <string name="startup_effect">Startup effect</string>
+
+    <string name="charge_title">Charging effects</string>
+    <string name="low_power_title">Low battery warning (19%)</string>
+    <string name="game_title">Game effects</string>
+    <string name="face_up_title">Face-down mute</string>
+    <string name="timing_title">Limit to a time window</string>
+    <string name="custom_time_title">Use custom time window</string>
+    <string name="custom_time_hint">HH-MM-HH-MM (e.g. 07-00-22-00)</string>
+    <string name="custom_time_button">Save time window</string>
+
+    <string name="per_app_title">Per-app notification effects</string>
+    <string name="per_app_hint">package.name</string>
+    <string name="per_app_add">Add / update</string>
+    <string name="per_app_remove">Remove</string>
+    <string name="per_app_none">No per-app overrides</string>
+
+    <string name="preview">Preview</string>
+    <string name="saved">Saved</string>
+</resources>

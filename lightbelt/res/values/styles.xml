@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <style name="LightbeltTheme" parent="@android:style/Theme.Material.Light">
+        <item name="android:colorAccent">@color/lightbelt_accent</item>
+    </style>
+</resources>

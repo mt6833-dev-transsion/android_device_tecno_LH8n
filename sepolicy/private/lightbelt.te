@@ -1,0 +1,6 @@
+# LightBelt sysfs command node.
+# The node is a dedicated sysfs_type (not the generic sysfs type) so the
+# appdomain neverallow on sysfs:dir_file_class_set write does not apply.
+type sysfs_lightbelt, sysfs_type, file_type;
+
+allow system_app sysfs_lightbelt:file { open write append getattr };
