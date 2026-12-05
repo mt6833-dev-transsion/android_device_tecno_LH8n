@@ -36,7 +36,7 @@ on post-fs-data
     chown system system /sys/devices/platform/odm/odm:smart_charging/smart_charging
     chmod 0666 /sys/devices/platform/odm/odm:smart_charging/smart_charging
     chown system system /sys/devices/platform/charger/bypass_charger
-    chmod 0666 /sys/devices/platform/charger/bypass_charger
+    chmod 0660 /sys/devices/platform/charger/bypass_charger
 	chmod 0666 /sys/devices/platform/tran_battery/tran_call_state
 	chown system system  /sys/devices/platform/tran_battery/tran_call_state
     chmod 0666 /sys/devices/platform/odm/odm:tran_battery/tran_call_state
