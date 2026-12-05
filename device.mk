@@ -189,7 +189,18 @@ PRODUCT_PACKAGES += \
     android.hardware.health-V1-ndk \
     android.hardware.health@2.1-impl \
     android.hardware.health@2.1-impl.recovery \
-    android.hardware.health@2.1-service
+    android.hardware.health@2.1-service \
+    vendor.lineage.health-service.default
+
+# The vendor bypass switch has inverted charging-enable polarity.
+$(call soong_config_set,lineage_health,charging_control_charging_path,/sys/devices/platform/charger/bypass_charger)
+$(call soong_config_set,lineage_health,charging_control_charging_enabled,0)
+$(call soong_config_set,lineage_health,charging_control_charging_disabled,1)
+$(call soong_config_set_bool,lineage_health,charging_control_supports_toggle,true)
+# shortcut: adapter-only power is unverified, enable BYPASS after a supported-charger test.
+$(call soong_config_set_bool,lineage_health,charging_control_supports_bypass,false)
+$(call soong_config_set_bool,lineage_health,charging_control_supports_deadline,false)
+$(call soong_config_set_bool,lineage_health,charging_control_supports_limit,false)
 
 # Init
 PRODUCT_PACKAGES += \
