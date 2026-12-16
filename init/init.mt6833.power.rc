@@ -81,8 +81,6 @@ on post-fs-data
     write /sys/block/sdb/queue/iostats 0
     write /sys/block/sdc/queue/iostats 0
     write /sys/block/sdc/queue/nr_requests 256
-    write /dev/sys/fs/by-name/userdata/cp_interval 6000
-    write /dev/sys/fs/by-name/userdata/gc_urgent_sleep_time 200
 
 on boot
     # boot perf. tune
@@ -111,6 +109,7 @@ on property:sys.boot_completed=1
     # Enable ZRAM on boot_complete
     swapon_all /vendor/etc/fstab.mt6833
     write /proc/sys/vm/swappiness 60
+    write /dev/sys/fs/by-name/userdata/cp_interval 600
 
     write /sys/devices/platform/11270000.ufshci/clkgate_enable 1
     write /proc/sys/kernel/sched_migration_cost_ns 200000
