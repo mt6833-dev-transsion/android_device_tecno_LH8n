@@ -102,6 +102,9 @@ on property:sys.boot_completed=1
     write /sys/kernel/tracing/instances/mmstat/events/mmstat/enable 1
     write /sys/kernel/tracing/instances/mmstat/tracing_on 1
 
+# PQ service data dir (stock creates it in init.pq.rc)
+    mkdir /data/pq 0775 system system encryption=Require
+
 #widevine driver node
     chmod 0660 /dev/drm_wv
     chown media system /dev/drm_wv
