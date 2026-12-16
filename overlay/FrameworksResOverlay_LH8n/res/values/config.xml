@@ -183,6 +183,13 @@
     <integer name="config_autoBrightnessBrighteningLightDebounce">1000</integer>
     <integer name="config_autoBrightnessDarkeningLightDebounce">1000</integer>
 
+    <!-- Poll the light sensor faster and ramp brightness smoothly so changes
+         feel responsive instead of stepping. -->
+    <integer name="config_autoBrightnessInitialLightSensorRate">125</integer>
+    <integer name="config_autoBrightnessLightSensorRate">125</integer>
+    <integer name="config_brightness_ramp_rate_fast">80</integer>
+    <integer name="config_brightness_ramp_rate_slow">25</integer>
+
     <!-- Flag indicating whether we should enable the automatic brightness.
          Software implementation will be used if config_hardware_auto_brightness_available is not set -->
     <bool name="config_automatic_brightness_available">true</bool>
