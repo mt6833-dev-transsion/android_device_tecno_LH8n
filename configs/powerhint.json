@@ -109,23 +109,20 @@
       "Path": "/sys/devices/system/cpu/cpufreq/policy0/scaling_max_freq",
       "Values": [
         "2000000",
-        "1900000",
-        "1800000",
-        "1700000",
-        "1625000",
+        "1916000",
+        "1812000",
+        "1750000",
+        "1645000",
         "1500000",
-        "1450000",
-        "1375000",
-        "1325000",
-        "1275000",
-        "1175000",
-        "1100000",
-        "1050000",
-        "999000",
-        "950000",
-        "900000",
-        "850000",
-        "774000",
+        "1393000",
+        "1287000",
+        "1128000",
+        "1048000",
+        "968000",
+        "862000",
+        "756000",
+        "703000",
+        "650000",
         "500000"
       ],
       "DefaultIndex": 0,
@@ -136,23 +133,20 @@
       "Path": "/sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq",
       "Values": [
         "2000000",
-        "1900000",
-        "1800000",
-        "1700000",
-        "1625000",
+        "1916000",
+        "1812000",
+        "1750000",
+        "1645000",
         "1500000",
-        "1450000",
-        "1375000",
-        "1325000",
-        "1275000",
-        "1175000",
-        "1100000",
-        "1050000",
-        "999000",
-        "950000",
-        "900000",
-        "850000",
-        "774000",
+        "1393000",
+        "1287000",
+        "1128000",
+        "1048000",
+        "968000",
+        "862000",
+        "756000",
+        "703000",
+        "650000",
         "500000"
       ],
       "ResetOnInit": true
@@ -162,25 +156,21 @@
       "Path": "/sys/devices/system/cpu/cpufreq/policy6/scaling_max_freq",
       "Values": [
         "2400000",
-        "2300000",
-        "2200000",
-        "2100000",
-        "1950000",
-        "1900000",
-        "1850000",
-        "1800000",
-        "1710000",
-        "1643000",
-        "1621000",
-        "1532000",
-        "1443000",
-        "1354000",
-        "1295000",
-        "1176000",
-        "1087000",
-        "998000",
-        "909000",
-        "850000"
+        "2306000",
+        "2203000",
+        "2118000",
+        "1993000",
+        "1837000",
+        "1650000",
+        "1534000",
+        "1418000",
+        "1274000",
+        "1129000",
+        "1042000",
+        "985000",
+        "898000",
+        "840000",
+        "725000"
       ],
       "DefaultIndex": 0,
       "ResetOnInit": true
@@ -190,25 +180,21 @@
       "Path": "/sys/devices/system/cpu/cpufreq/policy6/scaling_min_freq",
       "Values": [
         "2400000",
-        "2300000",
-        "2200000",
-        "2100000",
-        "1950000",
-        "1900000",
-        "1850000",
-        "1800000",
-        "1710000",
-        "1643000",
-        "1621000",
-        "1532000",
-        "1443000",
-        "1354000",
-        "1295000",
-        "1176000",
-        "1087000",
-        "998000",
-        "909000",
-        "850000"
+        "2306000",
+        "2203000",
+        "2118000",
+        "1993000",
+        "1837000",
+        "1650000",
+        "1534000",
+        "1418000",
+        "1274000",
+        "1129000",
+        "1042000",
+        "985000",
+        "898000",
+        "840000",
+        "725000"
       ],
       "ResetOnInit": true
     },
@@ -341,13 +327,13 @@
       "PowerHint": "AUDIO_STREAMING_LOW_LATENCY",
       "Node": "CPUEfficiencyClusterMinFreq",
       "Duration": 0,
-      "Value": "850000"
+      "Value": "862000"
     },
     {
       "PowerHint": "AUDIO_STREAMING_LOW_LATENCY",
       "Node": "CPUSuperClusterMinFreq",
       "Duration": 0,
-      "Value": "998000"
+      "Value": "985000"
     },
     {
       "PowerHint": "SUSTAINED_PERFORMANCE",
@@ -359,13 +345,13 @@
       "PowerHint": "SUSTAINED_PERFORMANCE",
       "Node": "CPUSuperClusterMaxFreq",
       "Duration": 0,
-      "Value": "1950000"
+      "Value": "1993000"
     },
     {
       "PowerHint": "SUSTAINED_PERFORMANCE",
       "Node": "CPUEfficiencyClusterMaxFreq",
       "Duration": 0,
-      "Value": "1800000"
+      "Value": "1812000"
     },
     {
       "PowerHint": "FIXED_PERFORMANCE",
@@ -413,19 +399,19 @@
       "PowerHint": "INTERACTION",
       "Node": "CPUEfficiencyClusterMinFreq",
       "Duration": 1500,
-      "Value": "1325000"
+      "Value": "1393000"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "CPUSuperClusterMinFreq",
       "Duration": 1500,
-      "Value": "1443000"
+      "Value": "1418000"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "CPUEfficiencyClusterMaxFreq",
       "Duration": 1500,
-      "Value": "1625000"
+      "Value": "1645000"
     },
     {
       "PowerHint": "INTERACTION",
@@ -527,13 +513,13 @@
       "PowerHint": "EXPENSIVE_RENDERING",
       "Node": "CPUSuperClusterMinFreq",
       "Duration": 1000,
-      "Value": "1950000"
+      "Value": "1993000"
     },
     {
       "PowerHint": "EXPENSIVE_RENDERING",
       "Node": "CPUEfficiencyClusterMinFreq",
       "Duration": 1000,
-      "Value": "1900000"
+      "Value": "1916000"
     },
     {
       "PowerHint": "EXPENSIVE_RENDERING",
