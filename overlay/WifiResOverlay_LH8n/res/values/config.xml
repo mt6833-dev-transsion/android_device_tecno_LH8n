@@ -17,6 +17,10 @@
            be checked via NL80211 interface -->
     <bool name="config_wifi11axSupportOverride">false</bool>
 
+    <!-- Keep Wi-Fi fully active while suspended; the MTK driver's suspend
+         power save causes suspend-time errors and delayed traffic. -->
+    <bool name="config_wifiSuspendOptimizationsEnabled">false</bool>
+
     <!-- Stock calibrated RSSI level thresholds (4 bars at -64 dBm) -->
     <integer-array name="config_wifiRssiLevelThresholds">
         <item>-90</item>
