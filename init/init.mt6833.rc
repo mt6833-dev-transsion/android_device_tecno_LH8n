@@ -253,7 +253,6 @@ on post-fs-data
     write /sys/block/dm-2/queue/read_ahead_kb 2048
     write /sys/block/dm-3/queue/read_ahead_kb 2048
     write /sys/block/dm-4/queue/read_ahead_kb 2048
-    write /sys/block/dm-5/queue/read_ahead_kb 2048
 
     chown system system /mnt/vendor/nvcfg
     chmod 0771 /mnt/vendor/nvcfg
@@ -1057,7 +1056,6 @@ on property:sys.boot_completed=1
     write /sys/block/dm-2/queue/read_ahead_kb 128
     write /sys/block/dm-3/queue/read_ahead_kb 128
     write /sys/block/dm-4/queue/read_ahead_kb 128
-    write /sys/block/dm-5/queue/read_ahead_kb 128
     write /dev/cpuset/dex2oat/cpus 0-3
     write /dev/cpuctl/dex2oat/cpu.shares 512
     setprop persist.vendor.powerhal.dex2oat_threads 4
