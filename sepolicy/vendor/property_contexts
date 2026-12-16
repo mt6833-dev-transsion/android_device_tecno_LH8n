@@ -1,6 +1,11 @@
 # Audio
 vendor.audiomediatek. u:object_r:vendor_audioserver_prop:s0
 
+# Bluetooth audio codecs
+persist.bluetooth.a2dp_ldac.default_quality_mode  u:object_r:vendor_mtk_default_prop:s0
+persist.bluetooth.a2dp_aac.vbr_supported           u:object_r:vendor_mtk_default_prop:s0
+persist.bluetooth.opus.enabled                     u:object_r:vendor_mtk_default_prop:s0
+
 # Camera
 persist.vendor.camera.                      u:object_r:vendor_camera_prop:s0
 vendor.camera.                              u:object_r:vendor_camera_prop:s0
