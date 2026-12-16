@@ -176,6 +176,16 @@ genfscon sysfs  /devices/platform/usb0/wakeup                                   
 genfscon sysfs  /devices/platform/odm/odm:usb_switch/power_supply/usb_switch/wakeup                   u:object_r:sysfs_wakeup:s0
 genfscon sysfs  /devices/platform/1c7b1000.i2c/i2c-15/15-006b/mt6338-auxadc/wakeup                    u:object_r:sysfs_wakeup:s0
 genfscon sysfs  /devices/platform/soc/1c804000.spmi/spmi-0/0-09/mt6685-rtc/wakeup                     u:object_r:sysfs_wakeup:s0
+genfscon sysfs  /devices/platform/10027000.spmi/spmi-0/0-03/wakeup                                    u:object_r:sysfs_wakeup:s0
+genfscon sysfs  /devices/platform/10228000.gce_mbox/wakeup                                            u:object_r:sysfs_wakeup:s0
+genfscon sysfs  /devices/platform/11018000.spi4/spi_master/spi4/spi4.0/input                           u:object_r:sysfs_wakeup:s0
+genfscon sysfs  /devices/platform/11cb0000.i2c/i2c-3/3-0008/wakeup                                     u:object_r:sysfs_wakeup:s0
+genfscon sysfs  /devices/platform/11e01000.i2c/i2c-5/5-0034/mt6360_chg.3.auto/wakeup                    u:object_r:sysfs_wakeup:s0
+genfscon sysfs  /devices/platform/11e01000.i2c/i2c-5/5-004e/wakeup                                     u:object_r:sysfs_wakeup:s0
+genfscon sysfs  /devices/platform/11f00000.i2c/i2c-6/6-0055/wakeup                                     u:object_r:sysfs_wakeup:s0
+genfscon sysfs  /devices/platform/18002000.consys/wakeup                                               u:object_r:sysfs_wakeup:s0
+genfscon sysfs  /devices/platform/.*/mt6359-pmic/mt-pmic                                               u:object_r:sysfs_pmu:s0
+genfscon sysfs  /devices/platform/.*/mt6359p/mt-pmic                                                    u:object_r:sysfs_pmu:s0
 
 # Proc
 genfscon proc /sys/kernel/sched_min_granularity_ns                                         u:object_r:proc_sched:s0
