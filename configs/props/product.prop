@@ -19,5 +19,10 @@ ro.fm.short_ana_sup=1
 # Telephony
 persist.vendor.radio.tsd.multisimmode=2
 
+# Bluetooth audio codecs
+persist.bluetooth.a2dp_ldac.default_quality_mode=HIGH
+persist.bluetooth.a2dp_aac.vbr_supported=true
+persist.bluetooth.opus.enabled=true
+
 # UI
 persist.sys.activity_anim_perf_override=true

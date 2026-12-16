@@ -35,10 +35,6 @@ bluetooth.profile.sap.server.enabled=true
 bluetooth.profile.vcp.controller.enabled=true
 ro.vendor.bluetooth.bt_multidevice_perform=600
 vendor.bluetooth.ldac.abr=true
-# Prefer the highest LDAC quality, allow AAC VBR and the Opus codec.
-persist.bluetooth.a2dp_ldac.default_quality_mode=HIGH
-persist.bluetooth.a2dp_aac.vbr_supported=true
-persist.bluetooth.opus.enabled=true
 ro.vendor.mtk.bt_sap_enable=true
 ro.vendor.bt.platform=connac1x
 
