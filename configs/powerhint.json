@@ -422,19 +422,19 @@
     {
       "PowerHint": "INTERACTION",
       "Node": "FGUclampMin",
-      "Duration": 3000,
+      "Duration": 1000,
       "Value": "10"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "TAUclampMin",
-      "Duration": 5000,
+      "Duration": 1000,
       "Value": "30"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "GpuPwrLevel",
-      "Duration": 1500,
+      "Duration": 500,
       "Value": "0"
     },
     {
