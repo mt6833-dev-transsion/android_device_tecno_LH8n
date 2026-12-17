@@ -9,6 +9,7 @@ KERNEL_PATH := device/tecno/LH8n-kernel
 # A/B
 AB_OTA_PARTITIONS += \
     boot \
+    dtbo \
     system \
     system_ext \
     product \
