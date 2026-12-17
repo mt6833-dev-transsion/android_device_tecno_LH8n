@@ -1,1 +1,4 @@
 get_prop(mtk_hal_pq, vendor_mtk_graphics_hwc_hdr_prop)
+
+allow mtk_hal_pq vendor_pq_data_file:dir rw_dir_perms;
+allow mtk_hal_pq vendor_pq_data_file:file create_file_perms;
