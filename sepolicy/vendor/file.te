@@ -10,6 +10,9 @@ type vendor_megvii_data_file, file_type, data_file_type, mlstrustedobject;
 # Display
 type vendor_sysfs_display, fs_type, sysfs_type;
 
+# Display PQ
+type vendor_pq_data_file, data_file_type, file_type;
+
 # DT2W
 type proc_gesture_function, fs_type, proc_type, sysfs_type;
 type proc_gesture_state, fs_type, proc_type, sysfs_type;
