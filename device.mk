@@ -432,8 +432,8 @@ PRODUCT_PACKAGES += \
     android.hardware.wifi.supplicant@1.3.vendor \
     android.hardware.wifi.supplicant@1.4.vendor \
     wpa_supplicant \
+    wpa_supplicant.conf \
     hostapd \
-    libwifi-hal-wrapper:64 \
     android.hardware.wifi-service
 
 PRODUCT_PACKAGES += \
@@ -442,7 +442,8 @@ PRODUCT_PACKAGES += \
     android.hardware.tetheroffload.control@1.1.vendor
 	
 PRODUCT_COPY_FILES += \
-    $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/wifi/,$(TARGET_COPY_OUT_VENDOR)/etc/wifi)
+    $(LOCAL_PATH)/configs/wifi/p2p_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/p2p_supplicant_overlay.conf \
+    $(LOCAL_PATH)/configs/wifi/wpa_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant_overlay.conf
 
 # Inherit the sign keys (optional)
 $(call inherit-product-if-exists, vendor/lineage-priv/keys/keys.mk)
