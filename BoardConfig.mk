@@ -204,7 +204,7 @@ WPA_SUPPLICANT_VERSION := VER_0_8_X
 BOARD_WPA_SUPPLICANT_DRIVER := NL80211
 BOARD_HOSTAPD_DRIVER := NL80211
 ifneq ($(wildcard hardware/mediatek/wlan/wpa_supplicant_8_lib/Android.bp),)
-BOARD_WPA_SUPPLICANT_PRIVATE_LIB := //hardware/mediatek/wlan/wpa_supplicant_8_lib:lib_driver_cmd_mt66xx
+BOARD_WPA_SUPPLICANT_PRIVATE_LIB := //hardware/mediatek/wlan/wpa_supplicant_8_lib:lib_driver_cmd_mtk
 endif
 WIFI_DRIVER_FW_PATH_PARAM := "/dev/wmtWifi"
 WIFI_DRIVER_FW_PATH_STA := "STA"
