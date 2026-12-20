@@ -44,4 +44,3 @@ vendor.tee.googlekey.status                          u:object_r:vendor_mtk_trust
 vendor.mtk.omx.core.prop   u:object_r:vendor_mtk_omx_core_prop:s0
 
 # MediaTek HDR
-ro.vendor.mtk_hdr_video_support                      u:object_r:vendor_mtk_graphics_hwc_hdr_prop:s0
