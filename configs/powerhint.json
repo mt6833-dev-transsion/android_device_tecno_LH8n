@@ -446,7 +446,7 @@
       "PowerHint": "INTERACTION",
       "Node": "GpuPwrLevel",
       "Duration": 500,
-      "Value": "0"
+      "Value": "16"
     },
     {
       "PowerHint": "INTERACTION",
