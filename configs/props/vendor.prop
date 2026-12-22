@@ -348,6 +348,7 @@ ro.vendor.wfd.dummy.enable=0
 ro.vendor.wfd.iframesize.level=0
 
 # WiFi
+wifi.supplicant_scan_interval=120
 ro.vendor.wlan.standalone.log=y
 ro.vendor.wlan.gen=gen4m
 ro.vendor.wlan.chrdev=wmt_chrdev_wifi
