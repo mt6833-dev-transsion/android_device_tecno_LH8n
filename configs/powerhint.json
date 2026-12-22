@@ -430,6 +430,17 @@
       "Node": "TAUclampMin",
       "Duration": 1000,
       "Value": "30"
+    },    {
+      "PowerHint": "GAME",
+      "Node": "TAUclampMin",
+      "Duration": 0,
+      "Value": "100"
+    },
+    {
+      "PowerHint": "GAME",
+      "Node": "GpuPwrLevel",
+      "Duration": 0,
+      "Value": "16"
     },
     {
       "PowerHint": "INTERACTION",
