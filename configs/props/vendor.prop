@@ -325,18 +325,17 @@ ro.surface_flinger.set_idle_timer_ms=600
 ro.surface_flinger.set_touch_timer_ms=600
 ro.surface_flinger.uclamp.min=328
 
-# Surface Flinger (Durations)
-debug.sf.use_phase_offsets_as_durations=1
-debug.sf.late.sf.duration=13800000
-debug.sf.late.app.duration=10000000
-debug.sf.early.sf.duration=13800000
-debug.sf.early.app.duration=10000000
-debug.sf.earlyGl.sf.duration=13800000
-debug.sf.earlyGl.app.duration=10000000
-debug.sf.hwc.min.duration=8500000
-debug.sf.late.app.duration.60=20000000
-debug.sf.early.app.duration.60=20000000
-debug.sf.earlyGl.app.duration.60=20000000
+# Surface Flinger (Phase offsets)
+# Keep the stock phase-offset configuration. A/B on this driver at 120 Hz:
+# stock offsets gave 0.42% / 3.15% jank (drawer / shade) versus 2.14% / 3.74%
+# with work durations, and this SurfaceFlinger binary does not read the
+# per-refresh-rate `debug.sf.*.duration.60` properties.
+debug.sf.high_fps_early_gl_phase_offset_ns=-4000000
+debug.sf.high_fps_early_phase_offset_ns=-4000000
+debug.sf.high_fps_late_app_phase_offset_ns=-2000000
+debug.sf.high_fps_late_sf_phase_offset_ns=-4000000
+ro.surface_flinger.vsync_event_phase_offset_ns=8400000
+ro.surface_flinger.vsync_sf_event_phase_offset_ns=-10933333
 
 # Trusted Execution Environment (TEE)
 ro.vendor.mtk_svp_on_mtee_support=1
