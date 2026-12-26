@@ -13,8 +13,12 @@ ro.config.system_vol_default=15
 persist.bluetooth.disableabsvol=true
 
 # Blur
+# Background blur on the Mali-G57 MC2 costs ~8 ms per frame on the drawer and
+# shade; with it enabled the launcher missed 70-80% of frames at 120 Hz. Turning
+# cross-window blur support off keeps the UI inside the frame budget and saves
+# GPU power. ro.sf.blurs_are_expensive is kept for any in-app blur path.
 ro.sf.blurs_are_expensive=1
-ro.surface_flinger.supports_background_blur=1
+ro.surface_flinger.supports_background_blur=0
 
 # media
 vendor.mtk_thumbnail_optimization=true
