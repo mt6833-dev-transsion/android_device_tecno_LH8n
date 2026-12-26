@@ -20,6 +20,10 @@ persist.bluetooth.disableabsvol=true
 ro.sf.blurs_are_expensive=1
 ro.surface_flinger.supports_background_blur=0
 
+# ART / Dex2oat
+pm.dexopt.first-boot=speed
+pm.dexopt.install=speed
+
 # media
 vendor.mtk_thumbnail_optimization=true
 
