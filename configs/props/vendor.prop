@@ -326,15 +326,18 @@ ro.surface_flinger.set_touch_timer_ms=600
 ro.surface_flinger.uclamp.min=328
 
 # Surface Flinger (Phase offsets)
-# Keep the stock phase-offset configuration. A/B on this driver at 120 Hz:
-# stock offsets gave 0.42% / 3.15% jank (drawer / shade) versus 2.14% / 3.74%
-# with work durations, and this SurfaceFlinger binary does not read the
-# per-refresh-rate `debug.sf.*.duration.60` properties.
+# This SurfaceFlinger binary has no per-refresh-rate work-duration properties,
+# so use the stock phase-offset model with tuned app offsets:
+# - Default (60 Hz): app offset 2.4 ms gives app work duration 20 ms and SF
+#   27.6 ms (the X670 split). 60 Hz shade jank went 4.74% -> 2.71%.
+# - High fps (90/120 Hz): app offset -3.5 ms gives app work duration
+#   21.72 ms at 90 Hz and 16.17 ms at 120 Hz. 120 Hz drawer jank went
+#   1.50% -> 0.17% in clean runs; 90 Hz stayed at 0.00%.
 debug.sf.high_fps_early_gl_phase_offset_ns=-4000000
 debug.sf.high_fps_early_phase_offset_ns=-4000000
-debug.sf.high_fps_late_app_phase_offset_ns=-2000000
+debug.sf.high_fps_late_app_phase_offset_ns=-3500000
 debug.sf.high_fps_late_sf_phase_offset_ns=-4000000
-ro.surface_flinger.vsync_event_phase_offset_ns=8400000
+ro.surface_flinger.vsync_event_phase_offset_ns=2400000
 ro.surface_flinger.vsync_sf_event_phase_offset_ns=-10933333
 
 # Trusted Execution Environment (TEE)
