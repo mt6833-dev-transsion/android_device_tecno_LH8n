@@ -51,7 +51,9 @@ on init
     write /dev/cpuset/foreground/cpus 0-7
     write /dev/cpuset/foreground/boost/cpus 0-7
     write /dev/cpuset/background/cpus 0-5
-    write /dev/cpuset/system-background/cpus 0-5
+    # SurfaceFlinger runs in system-background; restricting it to the LITTLE
+    # cores makes composition miss the 120 Hz deadline. Give it the full set.
+    write /dev/cpuset/system-background/cpus 0-7
     write /dev/cpuset/top-app/cpus 0-7
 
 on property:init.svc.vendor.charger=running
